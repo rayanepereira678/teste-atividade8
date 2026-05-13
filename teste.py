@@ -10,7 +10,7 @@ def get_base64_image(path):
 
 
 # imagem whatsapp
-zap_base64 = get_base64_image("Imagem do WhatsApp 2026-04-01.png")
+zap_base64 = get_base64_image("Imagem do WhatsApp 2026-04-15 às 11:30:34 (1).png")
 
 
 col_left, col_right = st.columns([3,1])
